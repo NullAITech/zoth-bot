@@ -13,7 +13,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-10B981?style=flat-square)](LICENSE)
 [![Workstation](https://img.shields.io/badge/Workstation-127.0.0.1%3A8146-38BDF8?style=flat-square)](http://127.0.0.1:8146)
 [![Portal](https://img.shields.io/badge/Portal-%3A9335-8B5CF6?style=flat-square)](#mobile-edge-portal-libportaljs)
-[![Dossier](https://img.shields.io/badge/Zoth_Studio_v2-Dossier-D4AF37?style=flat-square)](https://zoth.nullai.tech/tools/zoth-bot)
+[![Dossier](https://img.shields.io/badge/Zoth_Studio_v2-Dossier-D4AF37?style=flat-square)](https://zoth.tech/tools/zoth-bot)
 
 </div>
 
@@ -24,7 +24,7 @@
 ## 30-Second Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/zoth-bot.git
+git clone https://github.com/NullAITech/zoth-bot.git
 cd zoth-bot
 npm install
 
@@ -67,7 +67,7 @@ Zoth Bot is a local-first desk companion for Zoth OS (tool ID `zoth-bot`, catego
 | **Category** | `Swarm & Core` |
 | **Loopback Workstation** | `http://127.0.0.1:8146` (`server.py`, `DEFAULT_PORT = 8146`) |
 | **Mobile Edge Portal** | `127.0.0.1:9335` or `<tailscale-ip>:9335` (`ZOTH_PORTAL_PORT`, `0600` token gated) |
-| **Zoth Studio v2 Dossier** | [`https://zoth.nullai.tech/tools/zoth-bot`](https://zoth.nullai.tech/tools/zoth-bot) (`http://127.0.0.1:3000/tools/zoth-bot`) |
+| **Zoth Studio v2 Dossier** | [`https://zoth.tech/tools/zoth-bot`](https://zoth.tech/tools/zoth-bot) (`http://127.0.0.1:3000/tools/zoth-bot`) |
 | **ZothOS v3.4.0 CLI** | `zoth-bot` (`bin/zoth-bot`) |
 | **TUI / Benchmark** | `bin/zoth-bot-tui` (`--json`, `--benchmark`, `--frames`) |
 | **Summon Hotkeys** | `Ctrl+Shift+Space`, `Super+Shift+Z` |
@@ -168,4 +168,4 @@ Zoth Bot is 100% free and open-source with zero paywalls or feature gates. Optio
 
 ## License
 
-Released under the [MIT License](LICENSE). Engineered by **Neal Frazier Tech (@1nc0gn30) • NullAI Platform** · [GitHub (zoth-bot)](https://github.com/1nc0gn30/zoth-bot) · [NullAI Platform](https://nullai.tech).
+Released under the [MIT License](LICENSE). Engineered by **Neal Frazier Tech (@1nc0gn30) • NullAI Platform** · [GitHub (zoth-bot)](https://github.com/NullAITech/zoth-bot) · [NullAI Platform](https://nullai.tech).
